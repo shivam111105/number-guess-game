@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Guessing Game</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🎯 Number Guessing Game</h1>
+
+        <p class="info">
+            Guess a number between <b>1 and 10</b>
+        </p>
+
+        <input
+            type="text"
+            id="guess"
+            placeholder="Enter your guess"
+        >
+
+        <button onclick="checkGuess()">
+            Guess
+        </button>
+
+        <h2 id="message"></h2>
+
+        <p class="attempts">
+            Attempts:
+            <span id="attempts">0</span>
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

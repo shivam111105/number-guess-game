@@ -5,13 +5,16 @@
 }
 
 body{
+
     height:100vh;
 
     display:flex;
+
     justify-content:center;
+
     align-items:center;
 
-    font-family:Arial, Helvetica, sans-serif;
+    font-family:Arial;
 
     background:linear-gradient(
         135deg,
@@ -19,8 +22,6 @@ body{
         #7928ca,
         #2af598
     );
-
-    overflow:hidden;
 }
 
 .container{
@@ -39,20 +40,16 @@ body{
 
     box-shadow:
     0 0 25px rgba(0,0,0,0.3);
-
-    animation:float 3s ease-in-out infinite;
 }
 
 h1{
     color:white;
     margin-bottom:20px;
-    font-size:35px;
 }
 
 .info{
     color:white;
-    margin-bottom:25px;
-    font-size:18px;
+    margin-bottom:20px;
 }
 
 input{
@@ -63,13 +60,11 @@ input{
 
     border:none;
 
-    border-radius:12px;
-
-    outline:none;
-
-    font-size:18px;
+    border-radius:10px;
 
     margin-bottom:20px;
+
+    font-size:18px;
 }
 
 button{
@@ -80,11 +75,9 @@ button{
 
     border:none;
 
-    border-radius:12px;
+    border-radius:10px;
 
     background:#00ffcc;
-
-    color:black;
 
     font-size:18px;
 
@@ -103,27 +96,12 @@ button:hover{
 }
 
 h2{
-    margin-top:25px;
-    font-size:24px;
+    margin-top:20px;
 }
 
 .attempts{
+
     margin-top:15px;
+
     color:white;
-    font-size:18px;
-}
-
-@keyframes float{
-
-    0%{
-        transform:translateY(0px);
-    }
-
-    50%{
-        transform:translateY(-10px);
-    }
-
-    100%{
-        transform:translateY(0px);
-    }
 }
